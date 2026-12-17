@@ -1,0 +1,11 @@
+[project]
+name = "retailiq"
+version = "0.1.0"
+description = "Reproducible retail analytics (SQL, segmentation, churn, forecasting) on synthetic data"
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "scikit-learn"]
+license = {text = "MIT"}
+[tool.setuptools]
+packages = ["retailiq"]
+[tool.setuptools.package-data]
+retailiq = ["template.html"]
